@@ -1046,7 +1046,7 @@ function PhotoUpload() {
 // ── Playlist Section ────────────────────────────────────────────
 function PlaylistSection() {
   const ref = useReveal()
-  const spotifyUrl = 'https://open.spotify.com/playlist/0XZyUH2F1dj1gRxy4GZbar?si=nKy7wCEZR_ebki8VchL2Dw&utm_source=copy-link&pt=c8dd11d8e395198b3748902a69688ab1&pi=uo9PaJHoSn2_V&sci=spotify%3Acard-config%3A14qqZeppsf3YlPX3i5VsCp'  
+  const spotifyUrl = 'https://open.spotify.com/playlist/0XZyUH2F1dj1gRxy4GZbar?si=BiZJJWy7R3uIuY6ekR3tFw&utm_source=whatsapp&pt=ac32522871c161aa16f56708cf06806b&pi=a-kYdHs-R0KiJ&sci=spotify%3Acard-config%3A0VQ2l7mcZ0cqSevBGgvxJc'  
   return (
     <Section id="playlist" className="bg-[#fdfaf5]/80 relative overflow-hidden">
       {/* Notas musicales decorativas, muy sutiles */}
