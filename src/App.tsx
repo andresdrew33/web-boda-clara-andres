@@ -2,7 +2,7 @@ import { useState, useEffect, useRef, useCallback } from 'react'
 
 const WEDDING_DATE = new Date('2027-06-12T13:00:00')
 
-// ── Countdown hook ──────────────────────────────────────────────
+// ── Countdown hook ─────────────────────────────────────────────
 function useCountdown() {
   const [t, setT] = useState({ days: 0, hours: 0, minutes: 0, seconds: 0 })
   useEffect(() => {
